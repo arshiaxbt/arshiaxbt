@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm arshia
 
-<!--
-**arshiaxbt/arshiaxbt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Web3 apps on Solana and EVM, independently and at hackathons. I use AI-assisted prototyping to explore wallet, trading and alert workflows.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Contour](https://github.com/arshiaxbt/contour) — Crypto price picks and volatility sculpting on Solana pm-AMM.
+
+[leadgap](https://github.com/arshiaxbt/leadgap) — Exploring when Polymarket event odds move before the perp.
+
+[WhyTx](https://github.com/arshiaxbt/WhyTx) — Private, verifiable context for crypto transactions on Monad.
+
+## Connect
+
+[Link3](https://link3.to/arshiags) · [X](https://twitter.com/0xarshia)
