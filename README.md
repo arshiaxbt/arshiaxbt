@@ -12,4 +12,4 @@ I build Web3 apps on Solana and EVM, independently and at hackathons. I use AI-a
 
 ## Connect
 
-[Link3](https://link3.to/arshiags) · [X](https://twitter.com/0xarshia)
+[Website](https://arshia.gwei.limo/) · [X](https://twitter.com/0xarshia)
