@@ -1,8 +1,10 @@
 # Hi, I'm arshia
 
-I build Web3 apps on Solana and EVM, independently and at hackathons. I use AI-assisted prototyping to explore wallet, trading and alert workflows.
+I build open-source AI developer tools and Web3 apps on Solana and EVM, mostly independently and at hackathons.
 
 ## Selected projects
+
+[Wireseal](https://github.com/arshiaxbt/wireseal) — Open-source AI gateway routing free zero-card providers through one OpenAI, Anthropic, and MCP endpoint with Ed25519 response receipts ([wireseal.dev](https://wireseal.dev)).
 
 [Contour](https://github.com/arshiaxbt/contour) — Crypto price picks and volatility sculpting on Solana pm-AMM.
 
@@ -12,4 +14,4 @@ I build Web3 apps on Solana and EVM, independently and at hackathons. I use AI-a
 
 ## Connect
 
-[Website](https://arshia.gwei.limo/) · [X](https://twitter.com/0xarshia)
+[Wireseal](https://wireseal.dev) · [Website](https://arshia.gwei.limo/) · [X](https://x.com/0xarshia)
